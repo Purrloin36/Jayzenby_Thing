@@ -1,0 +1,9 @@
+{
+    "id":"JayxSolsticeYoai",
+    "name": "Jay's World",
+    "author": ["Placeholder"],
+    "description": "A mod based on me and my friends, for personal use",
+    "prefix": "jxsy",
+    "main_file": "main.lua",
+    "version": "0.0.1"
+}
