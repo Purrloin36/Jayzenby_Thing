@@ -1,8 +1,8 @@
 --#region Atlases
 
 SMODS.Atlas {
-    key = 'Joker_spritesheet',
-    path = 'Joker_spritesheet.png',
+    key = 'joker_spritesheet_real',
+    path = 'joker_spritesheet_real.png',
     px = 71,
     py = 95
 }
